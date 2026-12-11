@@ -1,13 +1,27 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "ECO/SOC",
+  "description": "ECO/SOC is an EEG dataset organized according to the Brain Imaging Data Structure (BIDS) standard, derived from OpenNeuro dataset ds009167 (first author Leslie Tricoche). The available README does not describe the experimental paradigm or participants. It documents only the software and standards used to organize the data: MNE-BIDS and the EEG-BIDS extension. Recordings are provided as BrainVision files (.vhdr, .vmrk, .eeg) with BIDS sidecar metadata.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009167.v1.1.0",
@@ -36,12 +50,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "235 MB (2 files)"
   ],
   "formats": [
     ".eeg",
@@ -53,28 +67,5 @@
     ".vmrk",
     ".yml"
   ],
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "BIDS"
-    },
-    {
-      "term": "MNE-BIDS"
-    },
-    {
-      "term": "BrainVision"
-    },
-    {
-      "term": "ECO/SOC"
-    }
-  ],
-  "description": "ECO/SOC is an EEG dataset in BIDS format (raw), deposited on OpenNeuro as ds009167 (version 1.1.0). The data were organized with MNE-BIDS following the EEG-BIDS specification and include BrainVision EEG recordings (.vhdr, .vmrk, .eeg) with accompanying JSON and TSV sidecar metadata.",
   "source_hash": "ecbf430017b857d9618cfb39dabcc3e819d0ed428147184f03e0982baa2d2203"
 }
